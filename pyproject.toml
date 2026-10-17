@@ -9,4 +9,5 @@ dependencies = [
     "numpy>=2.5.3",
     "scipy>=1.18.1",
     "seaborn>=0.13.2",
+    "stemgraphic>=0.9.1",
 ]
