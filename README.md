@@ -1,0 +1,1 @@
+Python Notebook Solutions to All Exercises in Probability and Statistics for Engineers and Scientists 9th ed
